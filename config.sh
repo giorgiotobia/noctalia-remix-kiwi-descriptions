@@ -488,7 +488,8 @@ EOF
 # cp /usr/share/strata/io.github.lgse.Strata.FileManager1.service /etc/skel/.local/share/dbus-1/services
 
 # Install Rhun
-curl -fsSL https://github.com/vshvedov/rhun/releases/latest/download/install.sh | sh -s -- --prefix /usr/local
+dnf -y install https://sourceforge.net/projects/noctalia-fedora-remix/files/rhun-0.20.1-1.x86_64.rpm/download
+# curl -fsSL https://github.com/vshvedov/rhun/releases/latest/download/install.sh | sh -s -- --prefix /usr/local
 
 # Create default settings for Rhun
 mkdir -p /etc/skel/.config/rhun/themes
