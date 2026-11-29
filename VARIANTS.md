@@ -39,3 +39,4 @@
 |                                | `oem`      | `Python-Classroom-Vagrant-VirtualBox` |
 | Phosh Spin                     | `iso`      | `Phosh-Desktop-Live`                  |
 |                                | `oem`      | `Phosh-Desktop-Disk`                  |
+| Noctalia Remix                 | `iso`      | `Noctalia-Desktop-Live`                       |

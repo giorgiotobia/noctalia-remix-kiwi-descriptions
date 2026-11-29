@@ -1,10 +1,10 @@
 <image>
         <profiles>
-                <profile name="Noctalia-Live" description="Noctalia Spin Live DVD">
+                <profile name="Noctalia-Live" description="Noctalia Remix Live DVD">
                         <requires profile="Noctalia-Desktop"/>
                         <requires profile="LiveInstall"/>
                 </profile>
-                <profile name="Noctalia-Disk" description="Noctalia Spin Install Disk">
+                <profile name="Noctalia-Disk" description="Noctalia Remix Install Disk">
                         <requires profile="Noctalia-Desktop"/>
                         <requires profile="BootDiskCore"/>
                 </profile>
@@ -12,15 +12,14 @@
         <repository type="rpm-md" alias="terra" priority="110" imageinclude="true" sourcetype="metalink">
                 <source path="https://tetsudou.fyralabs.com/metalink?repo=terra$releasever&amp;arch=$basearch"/>
         </repository>
-        <!-- <repository type="rpm-md" alias="eleve-strata" priority="110" imageinclude="true" sourcetype="baseurl" repository_gpgcheck="false" package_gpgcheck="true">
-                <source path="https://download.copr.fedorainfracloud.org/results/eleve/strata/fedora-$releasever-$basearch/">
-                        <signing key="https://download.copr.fedorainfracloud.org/results/eleve/strata/pubkey.gpg"/>
+        <repository type="rpm-md" alias="giorgiotobia-rhun" priority="110" imageinclude="true" sourcetype="baseurl" repository_gpgcheck="false" package_gpgcheck="true">
+                <source path="https://download.copr.fedorainfracloud.org/results/giorgiotobia/rhun/fedora-$releasever-$basearch/">
+                        <signing key="https://download.copr.fedorainfracloud.org/results/giorgiotobia/rhun/pubkey.gpg"/>
                 </source>
-        </repository> -->
+        </repository>
         <packages type="bootstrap" patternType="plusRecommended" profiles="Noctalia-Live,Noctalia-Disk">
                 <package name="generic-logos"/>
                 <package name="generic-release"/>
                 <package name="generic-release-notes"/>
         </packages>
 </image>
-
