@@ -506,7 +506,7 @@ EOF
 # Create default settings for Foot
 cp -r /etc/xdg/foot /etc/skel/.config
 mkdir -p /etc/skel/.config/foot/themes
-sed -i -e '1 i\[main]\ninclude=~/.config/foot/themes/noctalia' /etc/skel/.config/foot/foot.ini
+sed -i -e '1 i\[main]\ninclude=~/.config/foot/themes/noctalia' -e "s/^# pad=0x0(.*)/pad=5x5\1/" /etc/skel/.config/foot/foot.ini
 
 # Setup noctalia-greeter
 GREETER_USER=greetd /usr/share/noctalia-greeter/setup_greeter_system.sh
