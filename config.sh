@@ -476,21 +476,6 @@ community_ids = [ "rhun" ]
 
 EOF
 
-# # Create default setting for Strata
-# mkdir -p /etc/skel/.config/strata/themes
-
-# cat > /etc/skel/.config/strata/settings.toml <<EOF
-# theme = "noctalia"
-
-# EOF
-
-# mkdir -p /etc/skel/.local/share/dbus-1/services
-# cp /usr/share/strata/io.github.lgse.Strata.FileManager1.service /etc/skel/.local/share/dbus-1/services
-
-## Install Rhun
-# dnf -y install https://sourceforge.net/projects/noctalia-fedora-remix/files/rhun-0.20.1-1.x86_64.rpm/download
-# curl -fsSL https://github.com/vshvedov/rhun/releases/latest/download/install.sh | sh -s -- --prefix /usr/local
-
 # Create default settings for Rhun
 mkdir -p /etc/skel/.config/rhun/themes
 
