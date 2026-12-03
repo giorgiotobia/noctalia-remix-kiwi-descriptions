@@ -1,0 +1,11 @@
+[copr:copr.fedorainfracloud.org:giorgiotobia:rhun]
+name=Copr repo for rhun owned by giorgiotobia
+baseurl=https://download.copr.fedorainfracloud.org/results/giorgiotobia/rhun/fedora-$releasever-$basearch/
+type=rpm-md
+skip_if_unavailable=True
+gpgcheck=1
+gpgkey=https://download.copr.fedorainfracloud.org/results/giorgiotobia/rhun/pubkey.gpg
+repo_gpgcheck=0
+enabled=1
+enabled_metadata=1
+priority=110

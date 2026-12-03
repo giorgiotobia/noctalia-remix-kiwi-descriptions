@@ -448,10 +448,6 @@ EOF
 # Low priority to Terra repo
 sed -i -e "/name *=/a\priority = 110" /usr/share/dnf5/repos.d/terra.repo
 
-# Repo files installed under /usr
-mv /etc/yum.repos.d/giorgiotobia-rhun.repo /usr/share/dnf5/repos.d/
-sed -i -e "/gpgcheck *=/a\gpgkey=https://download.copr.fedorainfracloud.org/results/giorgiotobia/rhun/pubkey.gpg" /usr/share/dnf5/repos.d/giorgiotobia-rhun.repo
-
 # Copy umbriel config in /etc/skel
 cp -r /usr/share/umbriel /etc/skel/.config
 sed -i -r -e "s/(files = \[.*\]) *#.*$/\1/" \
