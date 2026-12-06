@@ -24,9 +24,9 @@ Everything else is standard Fedora core + dependencies
 ## Features
 
 - Noctalia v5.6.0
-- Umbriel nightly wayland compositor
-- Noctalia-greeter v1.7.0
-- Luciole nightly file manager
+- Umbriel wayland compositor nightly
+- Noctalia-greeter v1.7.2
+- Luciole file manager v1.0.0
 
 Noctalia github:
 - https://github.com/noctalia-dev
