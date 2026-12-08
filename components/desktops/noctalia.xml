@@ -19,8 +19,7 @@
                 <package name="luciole"/>
                 <package name="xwayland-satellite"/>
                 <package name="foot"/>
-                <ignore name="firefox"/>
-                <package name="ladybird"/>
+                <package name="firefox"/>                
                 <package name="rhun"/>
                 <package name="playerctl"/>
                 <package name="feh"/>

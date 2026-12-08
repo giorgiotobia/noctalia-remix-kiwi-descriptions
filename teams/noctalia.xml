@@ -17,11 +17,6 @@
                         <signing key="https://download.copr.fedorainfracloud.org/results/giorgiotobia/rhun/pubkey.gpg"/>
                 </source>
         </repository>
-         <repository type="rpm-md" alias="ladybird" sourcetype="baseurl" repository_gpgcheck="true" package_gpgcheck="true">
-                <source path="https://rpm.ladybird.org/">
-                        <signing key="https://rpm.ladybird.org/RPM-GPG-KEY-ladybird"/>
-                </source>
-        </repository>
         <packages type="bootstrap" patternType="plusRecommended" profiles="Noctalia-Live,Noctalia-Disk">
                 <package name="generic-logos"/>
                 <package name="generic-release"/>

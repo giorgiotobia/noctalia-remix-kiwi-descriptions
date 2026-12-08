@@ -39,17 +39,6 @@ sed -i -r -e "s/(NoDisplay=)true/\1false/" -e "s/(Terminal=)false/\1true/" /home
 
 sed -i -r -e "s/^.*(autostart = \[\"noctalia\").*/\1,\"umbriel msg cheatsheet-open\"\]/" /home/liveuser/.config/umbriel/config.toml
 
-# Ladybird settings
-mkdir -p /home/liveuser/.config/Ladybird/Profiles/default
-cat > /home/liveuser/.config/Ladybird/Profiles/default/Settings.json <<EOF
-{
-  "firstRunComplete": true,
-   "configVariables": {
-    "ui.window.use_client_side_decorations": false
-  }
-}
-EOF
-
 cat >> /home/liveuser/.config/umbriel/config.toml <<EOF
 
 [[window_rule]]
