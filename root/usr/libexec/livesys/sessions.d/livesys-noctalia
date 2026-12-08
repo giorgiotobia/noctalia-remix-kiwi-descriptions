@@ -4,8 +4,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 #
 
-WM=umbriel
-
 OUTPUT=$(file /sys/class/drm/*/modes | awk -F':' '/ASCII text/ {print $1}' | head -1)
 MONITOR=$(echo $OUTPUT | sed -re "s|/sys/class/drm/card[0-9]-(.*)/modes|\1|")
 RESOLUTION=$(head -1 $OUTPUT)
@@ -31,7 +29,7 @@ command = "/usr/bin/noctalia-greeter-session"
 user = "greetd"
 
 [initial_session]
-command = "'$WM'"
+command = "umbriel"
 user = "liveuser"
 EOF'
 
@@ -39,13 +37,25 @@ mkdir -p /home/liveuser/.local/share/applications
 cp /usr/share/applications/liveinst.desktop /home/liveuser/.local/share/applications
 sed -i -r -e "s/(NoDisplay=)true/\1false/" -e "s/(Terminal=)false/\1true/" /home/liveuser/.local/share/applications/liveinst.desktop
 
-# sed -i -r -e "s/^.*(autostart = \[\"noctalia\").*/\1,\"umbriel msg cheatsheet-open\",\"additional_setup.sh \&\"\]/" /home/liveuser/.config/umbriel/config.toml
+sed -i -r -e "s/^.*(autostart = \[\"noctalia\").*/\1,\"umbriel msg cheatsheet-open\"\]/" /home/liveuser/.config/umbriel/config.toml
+
+# Ladybird settings
+mkdir -p /home/liveuser/.config/Ladybird/Profiles/default
+cat > /home/liveuser/.config/Ladybird/Profiles/default/Settings.json <<EOF
+{
+  "firstRunComplete": true,
+   "configVariables": {
+    "ui.window.use_client_side_decorations": false
+  }
+}
+EOF
 
 cat >> /home/liveuser/.config/umbriel/config.toml <<EOF
 
 [[window_rule]]
 # match.app_id = "^org.fedoraproject.AnacondaInstaller$"
-match.app_id = "^liveinst$"
+# match.app_id = "^liveinst$"
+match.app_id = "org.ladybird.Ladybird"
 default_maximize = true
 
 EOF

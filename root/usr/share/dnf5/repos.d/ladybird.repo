@@ -1,0 +1,7 @@
+[ladybird]
+name=Ladybird
+baseurl=https://rpm.ladybird.org/
+enabled=1
+gpgcheck=1
+repo_gpgcheck=1
+gpgkey=https://rpm.ladybird.org/RPM-GPG-KEY-ladybird

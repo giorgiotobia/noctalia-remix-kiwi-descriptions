@@ -445,6 +445,9 @@ command = "/usr/bin/noctalia-greeter-session -- --session umbriel"
 user = "greetd"
 EOF
 
+# Change Anaconda browser
+sed -i -r -e "s/(webui_web_engine = ).*/\1ladybird/" /etc/anaconda/profile.d/noctalia.conf
+
 # Low priority to Terra repo
 sed -i -e "/name *=/a\priority = 110" /usr/share/dnf5/repos.d/terra.repo
 
