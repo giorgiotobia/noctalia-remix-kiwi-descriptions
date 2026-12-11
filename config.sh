@@ -518,8 +518,8 @@ sed -i -r -e '1 i\[main]\ninclude=~/.config/foot/themes/noctalia' -e "s/^# pad=0
 GREETER_USER=greetd /usr/share/noctalia-greeter/setup_greeter_system.sh
 
 # Copy postinstall script
-mv /tmp/additional_setup.sh /usr/local/bin
-chmod +x /usr/local/bin/additional_setup.sh
+# mv /tmp/additional_setup.sh /usr/local/bin
+# chmod +x /usr/local/bin/additional_setup.sh
 
 # Enable services
 systemctl enable livesys.service
@@ -527,7 +527,7 @@ systemctl enable livesys-late.service
 systemctl enable greetd.service
 systemctl enable systemd-resolved.service
 systemctl --global enable oo7-daemon.service
-
+systemctl daemon-reload
 fi
 
 #======================================
