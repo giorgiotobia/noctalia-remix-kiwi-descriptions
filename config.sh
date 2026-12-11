@@ -469,6 +469,28 @@ polkit_agent = true
 builtin_ids = [ "foot","umbriel","luciole" ]
 community_ids = [ "rhun" ]
 
+[bar.default]
+end = [
+    "media",
+    "tray",
+    "notifications",
+    "clipboard",
+    "network",
+    "bluetooth",
+    "volume",
+    "brightness",
+    "battery",
+    "settings_2",
+    "control-center",
+    "session"
+]
+
+[plugins]
+enabled = [ "0rz0rz0rz/umbriel-settings" ]
+
+[widget.settings_2]
+type = "0rz0rz0rz/umbriel-settings:settings"
+
 EOF
 
 # Create default settings for Rhun

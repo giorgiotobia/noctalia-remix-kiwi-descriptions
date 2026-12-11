@@ -19,6 +19,7 @@
                 <package name="luciole"/>
                 <package name="xdg-desktop-portal-umbriel"/>
                 <package name="umbriel"/>
+                <package name="python3-tomlkit"/>
                 <package name="terra-release"/>
                 <package name="xwayland-satellite"/>
                 <package name="foot"/>

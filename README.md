@@ -7,6 +7,8 @@ This is a simple remix of Fedora 45 x86_64, integrating a minimal system with al
 - Noctalia-greeter v1.7.2
 - Luciole file manager v1.1.0
 
+The community plugin "Umbriel settings" is enabled by default, the icon is left the Control center icon (the Owl).
+
 Built with fedora kiwi descriptions:
 - https://forge.fedoraproject.org/releng/kiwi-descriptions.git
 
