@@ -42,9 +42,7 @@ sed -i -r -e "s/^.*(autostart = \[\"noctalia\").*/\1,\"umbriel msg cheatsheet-op
 cat >> /home/liveuser/.config/umbriel/config.toml <<EOF
 
 [[window_rule]]
-# match.app_id = "^org.fedoraproject.AnacondaInstaller$"
-# match.app_id = "^liveinst$"
-match.app_id = "org.ladybird.Ladybird"
+match.app_id = "^liveinst$"
 default_maximize = true
 
 EOF
