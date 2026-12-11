@@ -29,6 +29,7 @@ Everything else is standard Fedora core + dependencies
 
 Noctalia Documentation:
 - https://docs.noctalia.dev/
+
 Noctalia github:
 - https://github.com/noctalia-dev
 
