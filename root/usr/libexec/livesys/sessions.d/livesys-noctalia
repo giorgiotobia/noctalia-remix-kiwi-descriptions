@@ -35,7 +35,7 @@ EOF'
 
 mkdir -p /home/liveuser/.local/share/applications
 cp /usr/share/applications/liveinst.desktop /home/liveuser/.local/share/applications
-sed -i -r -e "s/(NoDisplay=)true/\1false/" -e "s/(Terminal=)false/\1true/" /home/liveuser/.local/share/applications/liveinst.desktop
+sed -i -r -e "s/(NoDisplay=)true/\1false/" /home/liveuser/.local/share/applications/liveinst.desktop
 
 sed -i -r -e "s/^.*(autostart = \[\"noctalia\").*/\1,\"umbriel msg cheatsheet-open\"\]/" /home/liveuser/.config/umbriel/config.toml
 
