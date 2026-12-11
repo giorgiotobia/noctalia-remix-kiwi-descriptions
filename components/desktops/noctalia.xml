@@ -17,15 +17,15 @@
                 <package name="noctalia"/>
                 <package name="noctalia-greeter"/>
                 <package name="luciole"/>
+                <package name="xdg-desktop-portal-umbriel"/>
+                <package name="umbriel"/>
+                <package name="terra-release"/>
                 <package name="xwayland-satellite"/>
                 <package name="foot"/>
                 <package name="firefox"/>                
                 <package name="rhun"/>
                 <package name="playerctl"/>
                 <package name="feh"/>
-                <package name="egl-utils"/>
-                <package name="xdg-desktop-portal-umbriel-nightly"/>
-                <package name="umbriel-nightly"/>
-                <package name="terra-release"/>
+                <package name="egl-utils"/>    
         </packages>
 </image>

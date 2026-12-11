@@ -2,10 +2,10 @@
 # Noctalia Fedora Remix
 
 This is a simple remix of Fedora 45 x86_64, integrating a minimal system with all Noctalia dev projects:
-- Noctalia shell
-- Umbriel compositor
-- Greeter login screen
-- Luciole file manager
+- Noctalia v5.7.0
+- Umbriel wayland compositor v1.0.0
+- Noctalia-greeter v1.7.2
+- Luciole file manager v1.1.0
 
 Built with fedora kiwi descriptions:
 - https://forge.fedoraproject.org/releng/kiwi-descriptions.git
@@ -13,21 +13,20 @@ Built with fedora kiwi descriptions:
 with the addition of Fyra Labs Terra repository:
 - https://terrapkg.com
 
-Software is limited to the bare minimum:
+Noctalia is:
+    "A family of native Wayland projects that feel like one desktop.
+    A desktop shell, a compositor, a file manager, and a login screen that share one look, one palette, and one philosophy."
+- https://noctalia.dev/
+
+Additional software is limited to the bare minimum:
 - Foot terminal emulator
 - Firefox browser
-- Luciole file manager
 - Rhun text editor # https://rhun.app
 
 Everything else is standard Fedora core + dependencies
 
-## Features
-
-- Noctalia v5.6.0
-- Umbriel wayland compositor nightly
-- Noctalia-greeter v1.7.2
-- Luciole file manager v1.0.0
-
+Noctalia Documentation:
+- https://docs.noctalia.dev/
 Noctalia github:
 - https://github.com/noctalia-dev
 
