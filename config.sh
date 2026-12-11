@@ -480,16 +480,20 @@ end = [
     "volume",
     "brightness",
     "battery",
-    "settings_2",
+	"dnf-updater",
+    "umbriel-settings",
     "control-center",
     "session"
 ]
 
 [plugins]
-enabled = [ "0rz0rz0rz/umbriel-settings" ]
+enabled = [ "0rz0rz0rz/umbriel-settings", "strob3/dnf-updater" ]
 
-[widget.settings_2]
+[widget.umbriel-settings]
 type = "0rz0rz0rz/umbriel-settings:settings"
+
+[widget.dnf-updater]
+type = "strob3/dnf-updater:widget"
 
 EOF
 
