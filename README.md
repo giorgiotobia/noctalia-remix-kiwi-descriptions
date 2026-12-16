@@ -2,10 +2,10 @@
 # Noctalia Fedora Remix
 
 This is a simple remix of Fedora 45 x86_64, integrating a minimal system with all Noctalia dev projects:
-- Noctalia v5.7.0
-- Umbriel wayland compositor v1.0.0
-- Noctalia-greeter v1.7.2
-- Luciole file manager v1.1.0
+- Noctalia v5.8.0
+- Umbriel wayland compositor v1.1.0
+- Noctalia greeter v1.7.3
+- Luciole file manager v1.2.0
 
 The community plugins "Umbriel settings" and "Dnf updater" are enabled by default, the icons are left the Control center icon (Owl).
 
